@@ -1,0 +1,103 @@
+*{
+    color: white
+}
+p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    position: relative;
+    background-color:rgb(0, 0, 0)
+}
+#dimbu{
+    width: 50px;
+    height: 50px;
+}
+.bu{
+    height: 50px;
+    width: 50px;
+    background-color: chartreuse;
+position: sticky;
+top: 580px;
+left: 1270px
+ 
+}
+ul{
+    display: inline-block;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: greenyellow;
+    display: flex;  
+    justify-content: space-evenly;
+    height: 30px;
+    padding: 10px;
+   
+}
+.listlink{
+    list-style-type: none ;
+    
+}
+.link{
+    color: rgb(108, 4, 117);
+    text-decoration: none;
+}
+ul:hover{
+    background-color: rgb(216, 129, 15);
+}
+h1, h2{
+    font-family: 'Times New Roman', Times, serif;
+    color:blueviolet
+}
+
+.imgdim{
+    width: 38vw;
+    height: 26vw;
+}
+.aff {
+    display: flex;
+     gap: 20px;
+}
+.col{
+    flex: 3;
+}
+.bobo{
+    background-color: rgb(241, 241, 107);
+flex: 1
+}
+aside p{
+    color: black;
+    background-color: rgb(241, 241, 107);
+   
+}
+
+#vdm:hover{
+    display: block;
+    width: 8%;
+    border-bottom: 1px solid rgb(252, 236, 23);
+}
+li:hover{
+    width: 4%;
+    border-bottom: 1px solid rgb(252, 236, 23);
+}
+
+@media screen and (max-width: 430px) {
+    header .imglogo{
+        width: 100px;
+        height: ì40px;
+    }     
+    .bu{
+top: 580px;
+left: 1300px;
+    }
+  ul{
+    position: relative;
+font-size:x-small;
+padding:0px ;
+  }
+ 
+.aff{ 
+    display: flex;
+    flex-direction: column;
+}
+
+ }
+
